@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        h1 {
+            text-decoration: underline;
+            color: skyblue;
+            text-transform: uppercase;
+        }
+
+        table {
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th {
+            background-color: blueviolet;
+        }
+
+        th:hover {
+            background-color: chartreuse;
+        }
+
+        tr:nth-child(odd) {
+            background-color: aqua;
+
+            &:hover {
+                background-color: rgb(55, 206, 25);
+            }
+        }
+
+        tr:nth-child(even) {
+            background-color: burlywood;
+
+            &:hover {
+                background-color: rgb(209, 30, 69);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Table</h1>
+    <hr>
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>product</th>
+                <th>Qty</th>
+                <th>Price</th>
+                <th>Buy Qty</th>
+                <th>Total Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Mobile</td>
+                <td>1</td>
+                <td>10000</td>
+                <td>10</td>
+                <td>100000</td>
+            </tr>
+
+            <tr>
+                <td>Ipad</td>
+                <td>1</td>
+                <td>20000</td>
+                <td>10</td>
+                <td>200000</td>
+            </tr>
+
+            <tr>
+                <td>Laptop</td>
+                <td>1</td>
+                <td>30000</td>
+                <td>10</td>
+                <td>300000</td>
+            </tr>
+
+            <tr>
+                <td>TV</td>
+                <td>1</td>
+                <td>40000</td>
+                <td>10</td>
+                <td>400000</td>
+            </tr>
+
+            <tr>
+                <td>Computer</td>
+                <td>1</td>
+                <td>50000</td>
+                <td>10</td>
+                <td>500000</td>
+            </tr>
+            <tr>
+                <td colspan="4">Total</td>
+                <td>1500000</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</body>
+
+</html>

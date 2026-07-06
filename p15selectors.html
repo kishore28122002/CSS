@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        * {
+            margin: 20px;
+            padding: 0;
+        }
+
+        h1 {
+            background-color: red;
+        }
+
+        h2,
+        p,
+        h6 {
+            background-color: blue;
+        }
+
+        #id {
+            background-color: green;
+        }
+
+        .class {
+            background-color: yellow;
+        }
+
+        div h5 {
+            background-color: aqua;
+        }
+
+        input[type="button"]{
+            background-color: brown;
+            width: 100px;
+            height: 40px;
+            color: greenyellow;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Tag Selector</h1>
+    <h2>group Selector</h2>
+    <p>group Selector</p>
+    <h6>group Selector</h6>
+    <h3 id="id">Id Selector</h3>
+    <h4 class="class">Class Selector</h4>
+    <div>
+        <h5>Decentent Selector</h5>
+    </div>
+    <input type="button" value="Click">
+</body>
+
+</html>

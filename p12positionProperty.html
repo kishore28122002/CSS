@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning-Property</title>
+    <style>
+        h1 {
+            text-decoration: underline;
+            color: darkolivegreen;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            text-decoration: underline;
+            color: rgb(109, 7, 109);
+            text-transform: capitalize;
+        }
+
+        section {
+            display: flex;
+            gap: 20px;
+        }
+
+        div {
+            display: flex;
+            height: 200px;
+            width: 200px;
+            background-color: aquamarine;
+        }
+
+        #Relative {
+            height: 400px;
+            position: relative;
+            left: 50px;
+            right: 20px;
+            top: 50px;
+            bottom: 20px;
+        }
+
+        #Absolute div {
+            position: relative;
+        }
+
+        span {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        #Fixed {
+            position: fixed;
+            left: 750px;
+            top: 300px;
+        }
+
+        #Sticky {
+            position: sticky;
+            top: 0;
+            background-color: blueviolet;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Positioning-Property</h1>
+    <hr>
+
+    <h2>Position : Sticky</h2>
+    <section id="Sticky">
+        <div>box-1</div>
+        <div>box-2 </div>
+        <div>box-3</div>
+    </section>
+
+    <h2>Position : Static</h2>
+    <section id="Static">
+        <div>box-1</div>
+        <div>box-2 </div>
+        <div>box-3</div>
+    </section>
+    <hr>
+
+    <h2>Position : Relative</h2>
+    <section id="Relative">
+        <div>box-1</div>
+        <div>box-2 </div>
+        <div>box-3</div>
+    </section>
+    <hr>
+
+
+    <h2>Position : Absolute</h2>
+    <section id="Absolute">
+        <div><span>box-1</span></div>
+        <div><span>box-1</span></div>
+        <div><span>box-1</span></div>
+    </section>
+    <hr>
+
+    <h2>Position : Fixed</h2>
+    <section id="Fixed">
+        <div>box-1</div>
+        <div>box-2 </div>
+        <div>box-3</div>
+    </section>
+    <hr>
+
+</body>
+
+</html>

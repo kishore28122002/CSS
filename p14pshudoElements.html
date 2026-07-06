@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pshudo-Element</title>
+    <style>
+        h1 {
+            color: orange;
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+
+        h2::before {
+            content: "Before ";
+        }
+
+        h2::after {
+            content: "After";
+        }
+
+        p::first-letter {
+            font-size: 30px;
+        }
+
+        p::first-line {
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Pshudo-Element</h1>
+    <hr>
+    <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, nesciunt.</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto dolore, molestiae, illum inventore nihil, at
+        voluptas facere magnam neque quod nam dignissimos voluptate optio perferendis. A dolore eaque dignissimos
+        corrupti?Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora architecto nemo qui ab unde maxime,
+        ducimus, earum nulla nobis magnam, id assumenda voluptas ipsam quia a animi veniam perferendis eligendi.</p>
+</body>
+
+</html>

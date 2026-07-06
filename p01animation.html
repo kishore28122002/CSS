@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body {
+            overflow: hidden;
+        }
+
+        div {
+            position: relative;
+            left: 550px;
+            top: 60px;
+        }
+
+        img {
+            height: 400px;
+            animation-name: animate;
+            animation-duration: 5s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes animate {
+            0% {
+                transform: scale(1.2);
+            }
+
+            25% {
+                transform: rotate(180deg);
+            }
+
+            50% {
+                transform: translate(50px, 50px);
+
+            }
+
+            75% {
+                transform: skew(20deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Animation</h1>
+
+    <div>
+        <img src="Anime_Images/OnePiece.webp" alt="">
+    </div>
+</body>
+
+</html>

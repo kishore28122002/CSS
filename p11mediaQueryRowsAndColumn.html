@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        .row{
+            display: flex;
+        }
+        .col{
+            margin: 5px;
+            height: 200px;
+            width: 200px;
+            background-color: greenyellow ;
+        }
+
+        @media(min-width:620px) and (max-width:1024px){
+        .row{
+            display: flex;
+            flex-wrap: wrap;    
+            align-items: center;
+            justify-content: space-around;
+        }
+        .col{
+            margin: 10px;
+            background-color: yellow;
+        }
+        }
+
+        @media(min-width:320px) and (max-width:620px){
+        .row{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .col{
+            margin: 7px;
+            background-color: green;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="row">
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+    </div>
+    <div class="row">
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+    </div>
+</body>
+</html>

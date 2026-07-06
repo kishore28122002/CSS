@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform-Property</title>
+    <style>
+        h1 {
+            color: rgb(248, 77, 105);
+            text-transform: uppercase;
+            text-decoration: underline;
+        }
+
+        section {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        div {
+            height: 300px;
+            width: 200px;
+            margin: 20px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            border: 2px solid black;
+
+            /* transition-property: all;
+    transition-duration: 1.5s;
+    transition-timing-function: linear; */
+            transition: all 1.5s linear;
+
+        }
+
+
+
+        #one {
+            background-image: url(Anime_Images/Luffy.jfif);
+        }
+
+        #one:hover {
+            transform: translateX(50px);
+        }
+
+        #two {
+            background-image: url(Anime_Images/Zoro.jfif);
+
+        }
+
+        #two:hover {
+            transform: translateY(50px);
+        }
+
+        #three {
+            background-image: url(Anime_Images/Nami.jfif);
+
+        }
+
+        #three:hover {
+            transform: translate(50px, 50px);
+        }
+
+
+
+        #four {
+            background-image: url(Anime_Images/Usopp.jfif);
+
+        }
+
+        #four:hover {
+            transform: rotateX(30deg);
+        }
+
+
+        #five {
+            background-image: url(Anime_Images/Sanji.jpg);
+
+        }
+
+        #five:hover {
+            transform: rotateY(30deg);
+        }
+
+
+        #six {
+            background-image: url(Anime_Images/Chopper.jfif);
+
+        }
+
+        #six:hover {
+            transform: rotate(360deg);
+        }
+
+        #seven {
+            background-image: url(Anime_Images/Robin.jfif);
+
+        }
+
+        #seven:hover {
+            transform: scaleX(1.2);
+        }
+
+
+        #eight {
+            background-image: url(Anime_Images/Franky.jfif);
+
+        }
+
+        #eight:hover {
+            transform: scaleY(1.2);
+        }
+
+
+        #nine {
+            background-image: url(Anime_Images/Brook.jfif);
+
+        }
+
+        #nine:hover {
+            transform: scale(1.2);
+        }
+
+        #ten {
+            background-image: url(Anime_Images/Jinbe.jpg);
+
+        }
+
+        #ten:hover {
+            transform: skew(10deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Transform-Property</h1>
+    <hr>
+
+    <section>
+
+        <div id="one"></div>
+
+        <div id="two"></div>
+
+        <div id="three"></div>
+
+        <div id="four"></div>
+
+        <div id="five"></div>
+
+        <div id="six"></div>
+
+        <div id="seven"></div>
+
+        <div id="eight"></div>
+
+        <div id="nine"></div>
+
+        <div id="ten"></div>
+
+    </section>
+
+</body>
+
+</html>

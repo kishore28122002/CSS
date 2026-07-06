@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid-Layout</title>
+    <style>
+        h1 {
+            text-decoration: underline;
+            text-transform: uppercase;
+            color: rgb(61, 77, 77);
+            text-align: center;
+        }
+
+        div {
+            display: grid;
+            grid-template-rows: 10vh 65vh 10vh;
+            grid-template-areas:
+                "header header header header header"
+                "aside main main main main"
+                "footer footer footer footer footer";
+        }
+
+        header {
+            background-color: red;
+            grid-area: header;
+        }
+
+        aside {
+            background-color: blue;
+            grid-area: aside;
+
+        }
+
+        main {
+            background-color: green;
+            grid-area: main;
+        }
+
+        footer {
+            background-color: yellow;
+            grid-area: footer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Grid-Layout</h1>
+    <hr>
+
+    <div>
+        <header>
+            <h1>Header</h1>
+        </header>
+
+        <aside>
+            <h1>Aside</h1>
+        </aside>
+
+        <main>
+            <h1>Main</h1>
+        </main>
+
+        <footer>
+            <h1>Footer</h1>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
